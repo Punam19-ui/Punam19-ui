@@ -8,7 +8,7 @@
 
 - 🎓 Final-year Computer Engineering student passionate about software development.
 - 💻 Enjoy building practical applications and exploring new technologies.
-- 🐍 Work with Python, Java, C, C++ and JavaScript.
+- 🐍 Work with  Java, C, C++,Python and JavaScript.
 - 🌐 Interested in backend development, web technologies and database management.
 - 🤖 Exploring Artificial Intelligence, Generative AI and Machine Learning.
 - 🧩 Improving my Data Structures, Algorithms and problem-solving skills.
@@ -22,26 +22,14 @@
 
 ## 💻 Tech Stack
 
-**Programming Languages:**  
-Python • Java • C • C++ • JavaScript
-
-**Web Technologies & Frameworks:**  
-HTML5 • CSS3 • Bootstrap • ReactJS • Node.js • Express.js
-
-**Database Technologies:**  
-SQL • MySQL • MongoDB
-
-**AI & Automation:**  
-Generative AI • Prompt Engineering • Rule-Based Automation
-
-**Cloud & Data Technologies:**  
-AWS Cloud Fundamentals • Cloud Computing • RDBMS • NoSQL
-
-**Development Tools:**  
-Git • GitHub • VS Code • Linux
-
-**Core Concepts:**  
-Data Structures & Algorithms • Object-Oriented Programming • Operating Systems • Computer Networks
+- **Languages**: Python, Java, C, C++, JavaScript
+- **Frontend**: HTML5, CSS3, Bootstrap, React.js
+- **Backend**: Node.js, Express.js
+- **Databases**: MySQL, MongoDB, SQL
+- **AI Technologies**: Generative AI, Prompt Engineering, Rule-Based Automation
+- **Cloud**: AWS Cloud Fundamentals, Cloud Computing
+- **Tools**: Git, GitHub, VS Code, Linux
+- **CS Fundamentals**: DSA, OOP, Operating Systems, Computer Networks
 
 ---
 
@@ -62,7 +50,7 @@ Data Structures & Algorithms • Object-Oriented Programming • Operating Syste
   <a href="https://github.com/Punam19-ui">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
- <a href="mailto:punamaher2005@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=punamaher2005@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me">
 </a>
 </p>
