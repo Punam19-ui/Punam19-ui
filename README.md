@@ -1,6 +1,6 @@
 # Hi, I'm Punam Aher! 👋
 
-🎓 Final-Year Computer Engineering Student  
+Computer Engineering   
 
 ---
 
